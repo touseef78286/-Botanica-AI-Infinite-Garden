@@ -1,0 +1,7 @@
+{
+  "name": "Botanica AI: Infinite Garden",
+  "description": "A creative studio combining interactive canvas procedural flowers with powerful Gemini-powered image generation, editing, and video synthesis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
